@@ -2,6 +2,8 @@
 
 Biblioteka w języku [Sowa](https://github.com/sowalang/sowa): sprawdza i zapisuje numery rachunków bankowych IBAN.
 
+**Wersje 0.x są próbne.** Funkcje i typy mogą się zmienić w każdej wersji.
+
 ```sh
 sowa add https://github.com/sowalang/iban
 ```
