@@ -24,7 +24,10 @@ Wszystko, co biblioteka udostępnia, stoi w [src/iban.sowa](src/iban.sowa). Resz
 ```sh
 sowa check
 sowa test
+sowa review --base main
 ```
+
+Wynik tych poleceń wklej do opisu PR. Resztę opisu, czyli co ma przejrzeć człowiek, tłumaczy [Opis PR w Sowie](https://github.com/sowalang/sowa/blob/main/docs/pull-requests.md).
 
 Wersja to tag `vX.Y.Z`. Wydanego tagu się nie przesuwa: programy mają w `sowa.toml` hash plików i odrzucą inną treść. Poprawka to zawsze nowa wersja.
 
