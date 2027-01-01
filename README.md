@@ -1,6 +1,6 @@
 # iban
 
-Biblioteka w języku [Sowa](https://github.com/marcin/sowa): sprawdza i zapisuje numery rachunków bankowych IBAN.
+Biblioteka w języku [Sowa](https://github.com/sowalang/sowa): sprawdza i zapisuje numery rachunków bankowych IBAN.
 
 ```sh
 sowa add https://github.com/sowalang/iban
